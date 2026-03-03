@@ -1,0 +1,25 @@
+body {
+    margin: 0;
+    height: 300vh;
+    /* creates scroll space */
+    background: black;
+    overflow-x: hidden;
+}
+
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: block;
+}
+
+.title {
+    position: fixed;
+    top: 40px;
+    width: 100%;
+    text-align: center;
+    font-family: Arial;
+    font-size: 2rem;
+    color: white;
+    z-index: 10;
+}
